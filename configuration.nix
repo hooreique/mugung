@@ -152,9 +152,17 @@
 
   fonts.fontconfig.subpixel.rgba = "rgb";
 
-  # For Zen
-  #   flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+  # For Zen, Orion
+  #   flatpak remotes
+  #   flatpak remote-add flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+  #   flatpak remote-delete flathub
+  #   flatpak remote-add orion-beta https://flatpak.orionbrowser.com/orion-beta.flatpakrepo
+  #   flatpak remote-delete orion-beta
   #   flatpak install flathub app.zen_browser.zen
+  #   flatpak uninstall app.zen_browser.zen
+  #   flatpak install orion-beta com.kagi.Orion
+  #   flatpak uninstall com.kagi.Orion
+  #   flatpak uninstall --unused
   services.flatpak.enable = true;
 
   services.smartd.enable = true;
